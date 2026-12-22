@@ -178,7 +178,6 @@ jainesh = {
 | 🥇 **1st Place – UNC Charlotte Hackathon 2023** | Event-tracking integration in Canvas |
 | 🏁 **5 Hackathons in 2026** | HackNC · DivHacks · HooHacks · Hacklytics · HackNC State |
 | ☁️ **AWS Cloud Architecture Certificate** | Amazon Web Services |
-| 🤖 **AWS Machine Learning Engineer – Associate** | Amazon Web Services |
 
 ---
 
